@@ -1,1 +1,1 @@
-Welcome to the Face_yolo_nas wiki!
+Bem‐vindo à Wiki do FaceDetection‐YOLO‐NAS!
