@@ -1,1 +1,1 @@
-.
+🚀 [@avantibootcamp](https://avantibootcamp.com/) está conosco nessa jornada de detecção facial com YOLO NAS!
