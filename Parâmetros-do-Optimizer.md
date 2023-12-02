@@ -1,48 +1,46 @@
-
 # Análise do Parâmetro Optimizer
 
 ## Biblioteca Utilizada
 
-O algoritmo faz uso da biblioteca PyTorch.
+O algoritmo foi implementado utilizando a biblioteca PyTorch.
 
 ## Optimizers Disponíveis
 
 1.  **Adam**
     
-    -   Converge mais rápido.
-    -   Mistura dos modelos Momentum e RMS_PROP.
+    -   Rápida convergência.
+    -   Combinação dos modelos Momentum e RMS_PROP.
 2.  **Stochastic Gradient Descent (SGD)**
     
-    -   Generaliza melhor.
-    -   Pode ser uma alternativa ao Adam.
+    -   Boa generalização.
+    -   Alternativa viável ao Adam.
 3.  **AdamW**
     
-    -   Semelhante ao Adam.
-    -   Ponto forte: Melhora a generalização.
+    -   Similar ao Adam.
+    -   Destaque: Aprimora a generalização.
 4.  **RMS_PROP**
     
-    -   Boa convergência.
-    -   Problemas de velocidade.
-    -   Desempenho precisa ser testado.
+    -   Convergência eficaz.
+    -   Questões de velocidade que demandam testes para avaliar o desempenho.
 5.  **RMSpropTF**
     
-    -   Versão do TensorFlow do RMS_PROP.
-    -   Mudança principal: Acúmulo do Momentum.
+    -   Versão TensorFlow do RMS_PROP.
+    -   Alteração principal: Acúmulo de Momentum.
 6.  **Lamb**
     
-    -   Funcionou bem em algoritmos CNN como RESNET-50 e BERT.
-    -   Reduziu o processamento de BERT de 3 dias para 76 minutos.
+    -   Eficiente em CNNs como RESNET-50 e BERT.
+    -   Redução significativa no processamento do BERT (de 3 dias para 76 minutos).
 7.  **Lion**
     
     -   Desenvolvido pela Google.
     -   Inspirado no comportamento de populações de leões.
-    -   Utilizado em problemas complexos como rota de trânsito mais segura, classificação de texto e análise de interesses comuns.
+    -   Aplicável a problemas complexos como rotas de trânsito, classificação de texto e análise de interesses comuns.
 8.  **Optimizer Customizado**
     
 
 ## Proposta de Optimizer
 
-Investir em testes com SGD, AdamW e Lamb. Comparar os resultados entre eles e o Adam. Buscar um equilíbrio entre rapidez e desempenho.
+A sugestão é realizar testes com SGD, AdamW e Lamb, comparando os resultados com o Adam. Buscar um equilíbrio entre velocidade e desempenho.
 
 ## Fontes
 
