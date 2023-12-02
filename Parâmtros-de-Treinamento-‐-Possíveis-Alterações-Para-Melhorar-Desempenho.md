@@ -78,3 +78,13 @@ Outros parâmetros consideráveis, mas não incorporados no código em seu forma
   
 
 A importância da função de perda e reajuste de seus parâmetros, então, se faz evidente em seu papel como um guia para o ajuste de outros parâmetros mais generalizados no processo de treinamento, garantindo que os padrões incorporados pelo modelo são relevantes e obtenham previsões precisas.
+
+## Bibliografia
+
+- [A Very Short Visual Introduction to Learning Rate Schedulers with Code](https://medium.com/@theom/a-very-short-visual-introduction-to-learning-rate-schedulers-with-code-189eddffdb00)
+
+- [How to Choose a Learning Rate Scheduler](https://neptune.ai/blog/how-to-choose-a-learning-rate-scheduler#:~:text=A%20Learning%20rate%20schedule%20is,iterations%20as%20the%20training%20progresses.)
+
+- [Cosine Annealing](https://serp.ai/cosine-annealing/)
+
+- [Deci.ai Documentation on PPYoloELoss](https://docs.deci.ai/super-gradients/latest/docstring/training/losses.html#latest.src.super_gradients.training.losses.ppyolo_loss.PPYoloELoss)
