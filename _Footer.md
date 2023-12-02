@@ -8,7 +8,7 @@ O projeto teve início com a implementação da arquitetura YOLO NAS para detec�
 
 ## Melhorias e Estudos sobre Parâmetros
 
-Durante o desenvolvimento do projeto, foram realizados estudos abrangentes para aprimorar os parâmetros de treinamento. Diversas abordagens foram exploradas, incluindo ajustes na taxa de aprendizado, configurações de warm-up, otimizadores alternativos e a aplicação de técnicas avançadas, como o Exponential Moving Average (EMA).
+Durante o desenvolvimento do projeto, foram realizados estudos abrangentes para aprimorar os parâmetros de treinamento. Diversas abordagens foram exploradas, incluindo ajustes na taxa de aprendizado, configurações de warm-up, otimizadores alternativos e a aplicação de técnicas avançadas.
 
 A Wiki fornece informações detalhadas sobre cada experimento, seus resultados e as razões por trás das escolhas de ajustes específicos. Isso proporciona uma compreensão profunda das estratégias aplicadas para alcançar um desempenho superior.
 
